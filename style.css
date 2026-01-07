@@ -1,0 +1,62 @@
+/* h1{
+    color:aquamarine;
+    margin: top 200px;
+    border: 2px solid black;
+    text-align: center;
+} */
+@import url('https://fonts.googleapis.com/css2?family=BBH+Hegarty&display=swap');
+body{
+    background-image: url(https://theflora.in/cdn/shop/articles/pexels-brett-sayles-992734_1.jpg?v=1738243273&width=2048);
+    background-repeat: repeat;
+    background-size: 100%;
+    background-position: top right;
+    background-attachment: fixed;
+    text-align: center;
+    background-color: antiquewhite;
+}
+/* h1{
+    font-size: 10em;
+} */
+#input{
+    border: 2px solid;
+    border-radius: 10%;
+}
+.circle{
+    width: 150px;
+    height: 150px;
+    border: 2px solid;
+    background-color: pink;
+    border-radius: 50%;
+}
+.triangle{
+    width: 0;
+    height: 0;
+ border-left: 50px solid transparent;
+border-right: 50px solid transparent;
+border-bottom: 100px solid green;
+}
+h1,p{
+  font-family: "BBH Hegarty", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+ul a{
+    text-decoration: none;
+    padding: 10px;
+    color: black;
+}
+ul{
+    margin-left: 300px;
+}
+a:hover{
+    background-color: rgb(202, 23, 131);
+    color: rgb(255, 221, 255);
+
+}
+.container{
+    display: grid
+    /* flex-direction: row;
+    gap: 10px;
+    flex-wrap: wrap; */
+}
+
